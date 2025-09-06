@@ -1,0 +1,26 @@
+ANCHOR = "anchor"
+STATE = "state"
+QUEST = "quest"
+PICKUP = "pickup"
+CONNECTION = "conn"
+REFILL = "refill"
+NOSPAWN = "nospawn"
+TPRESTRICTION = "tprestriction"
+REGION = "region"
+REQUIREMENT = "requirement"
+DOOR = "door"
+
+DIFF_MOKI = "moki"
+DIFF_GORLEK = "gorlek"
+DIFF_KII = "kii"
+DIFF_UNSAFE = "unsafe"
+ALL_DIFF_LIST = [DIFF_MOKI, DIFF_GORLEK, DIFF_KII, DIFF_UNSAFE]
+
+FREE = "free"
+COMBAT = "Combat"
+BOSS = "Boss"
+DAMAGE = "Damage"
+KEYSTONE = "Keystone"
+GORLEK_ORE = "Ore"
+SPIRIT_LIGHT = "SpiritLight"
+
